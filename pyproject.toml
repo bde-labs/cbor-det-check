@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbor-det-check"
+version = "0.1.0"
+description = "Offline RFC 8949 CBOR checker: well-formedness, deterministic encoding, NaN-key erratum, and a canonical rewriter."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["cbor", "rfc8949", "deterministic-encoding", "canonical", "cose", "validator", "cli"]
+
+[project.scripts]
+cbor-det-check = "cbor_det_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cbor-det-check"
+Issues = "https://github.com/bde-labs/cbor-det-check/issues"
+
+[tool.setuptools]
+packages = ["cbor_det_check"]
