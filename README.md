@@ -1,3 +1,5 @@
+# cbor-det-check
+
 CBOR data can be well-formed yet unsuitable for deterministic encoding.
 
 ![Checks](https://github.com/bde-labs/cbor-det-check/actions/workflows/checks.yml/badge.svg)
@@ -45,3 +47,5 @@ This tool does not support diagnostic notation, CDDL, COSE/CWT, CBOR sequences, 
 ## Contributing
 
 Issues, fixtures, and pull requests are welcome.
+
+Report bugs and request features at https://github.com/bde-labs/cbor-det-check/issues. Ask questions and share ideas at https://github.com/bde-labs/cbor-det-check/discussions.
