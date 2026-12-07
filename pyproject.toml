@@ -17,6 +17,7 @@ cbor-det-check = "cbor_det_check.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/bde-labs/cbor-det-check"
+Repository = "https://github.com/bde-labs/cbor-det-check"
 Issues = "https://github.com/bde-labs/cbor-det-check/issues"
 
 [tool.setuptools]
